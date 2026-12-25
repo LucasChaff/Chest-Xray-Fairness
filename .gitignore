@@ -1,0 +1,10 @@
+data/
+poids_csv/
+expe_log/
+results/individual_reweighted.csv
+*.ckpt
+*.pth
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env

@@ -1,0 +1,4 @@
+weighting,balanced_accuracy,accuracy,disparate_impact,statistical_parity_difference,equal_opportunity_difference
+uniform,0.6715,0.6800,0.8093,-0.0829,-0.0485
+age,0.6844,0.6850,0.8796,-0.0633,0.0052
+age_gender,0.6806,0.6911,0.8809,-0.0450,0.0087

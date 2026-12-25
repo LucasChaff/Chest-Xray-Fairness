@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+plotly
+scikit-learn
+aif360
+torch
+torchvision
+torchmetrics
+pytorch-lightning
+tensorboard
+pillow
+tqdm
+jupyterlab
